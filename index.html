@@ -148,7 +148,12 @@ code{font:12.5px 'JetBrains Mono',monospace;background:var(--bg);border:1px soli
 .empty{display:none;color:var(--muted);padding:20px 0}
 
 /* PROJECTS */
-.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:32px;margin-bottom:24px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin-bottom:24px;overflow:hidden}
+.proj-body{padding:32px}
+.proj-thumb{position:relative;aspect-ratio:16/9;background:#11182B}
+.proj-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.proj-thumb::before{content:"";position:absolute;top:0;left:0;right:0;height:34px;background:rgba(0,0,0,.22);display:flex;z-index:1}
+.proj-thumb::after{content:"\2022 \2022 \2022";position:absolute;top:0;left:16px;height:34px;display:flex;align-items:center;color:rgba(255,255,255,.55);font-size:18px;letter-spacing:4px;z-index:2}
 .proj-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:12px}
 .proj h3{font-size:22px;color:var(--navy)}
 .proj .kicker{font-size:13.5px;color:var(--muted)}
@@ -612,6 +617,8 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
     <p class="sub">The Odoo work is the day job. Outside of it, this is what I build — safety tech, business tools, AI products, and games — each one designed, built, and deployed solo.</p>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/quantix-studio.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Quantix Studio cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Quantix Studio — Prompt-to-Design Engine</h3><div class="kicker">Quantix Nexus · Next.js · Live</div></div></div>
       <p>A design tool that turns a short style prompt into a real poster, logo, or social post — composed by a rule-based design engine I built myself, with no third-party image-generation API and no trained model involved.</p>
       <a class="live-link" href="https://quantix-studio.vercel.app/" target="_blank" rel="noopener">View live site ↗ quantix-studio.vercel.app</a>
@@ -626,9 +633,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         </ul></div>
       </div>
       <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">SVG</span><span class="tag">Design Systems</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/nexus-shield.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Nexus Shield cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Nexus Shield — Real-Time Personal Safety Location Sharing</h3><div class="kicker">Personal project · Next.js · Live</div></div></div>
       <p>A consent-based location-sharing web app for personal safety — share your live location with someone you trust until you're safe, with no account required on either side.</p>
       <a class="live-link" href="https://nexus-shield-liart.vercel.app/" target="_blank" rel="noopener">View live site ↗ nexus-shield-liart.vercel.app</a>
@@ -645,9 +655,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         </ul></div>
       </div>
       <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Vercel Blob</span><span class="tag">PWA</span><span class="tag">Geolocation API</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/manzil.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Manzil cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Manzil — Delivery Dispatch Platform</h3><div class="kicker">Personal project · React · Live</div></div></div>
       <p>A delivery dispatch product for bakeries, pharmacies, and restaurants that run their own riders — rider assignment, live tracking, and settlement, built end to end under his own name.</p>
       <a class="live-link" href="https://manzil-phi-sepia.vercel.app/" target="_blank" rel="noopener">View live site ↗ manzil-phi-sepia.vercel.app</a>
@@ -662,9 +675,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         </ul></div>
       </div>
       <div class="tags"><span class="tag">React</span><span class="tag">Dispatch</span><span class="tag">Live Tracking</span><span class="tag">Business Insights</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/wander-hub-ai.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Wander Hub AI cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Wander Hub AI — Intelligent Travel Planning System</h3><div class="kicker">BSCS Final Year Project · University of Central Punjab · 2025 – 2026</div></div></div>
       <p>An AI-powered tourism assistant for Pakistan and Saudi Arabia that makes trip planning simpler and more personal — smart package recommendations, an NLP chatbot, voice interaction, multilingual translation, real-time weather, and currency conversion in one platform for travelers, guides, and admins. Designed and built end to end.</p>
       <div class="proj-cols">
@@ -683,9 +699,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         </ul></div>
       </div>
       <div class="tags"><span class="tag">Python (Flask)</span><span class="tag">Node.js</span><span class="tag">scikit-learn</span><span class="tag">KNN</span><span class="tag">K-Means</span><span class="tag">NLP</span><span class="tag">MySQL</span><span class="tag">JWT Auth</span><span class="tag">Tailwind CSS</span><span class="tag">Open-Meteo API</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/mian-amjad-garments.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Mian Amjad Garments cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Mian Amjad Garments — Business Management System</h3><div class="kicker">Client project · Full-stack · Live in use</div></div></div>
       <p>A full-stack inventory, billing, and ledger system for a garments/textile business, built solo — frontend, backend API, and business logic.</p>
       <a class="live-link" href="https://mian-amjad-garments-erp.vercel.app/" target="_blank" rel="noopener">View live site ↗ mian-amjad-garments-erp.vercel.app</a>
@@ -703,9 +722,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         </ul></div>
       </div>
       <div class="tags"><span class="tag">JavaScript (SPA)</span><span class="tag">REST API</span><span class="tag">Token Auth</span><span class="tag">Invoice Generation</span><span class="tag">Ledger &amp; Payments</span><span class="tag">Role-Based Access</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/context-nexus.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Context Nexus cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Context Nexus</h3><div class="kicker">Quantix Nexus · SEO analysis tool · Live</div></div></div>
       <p>An SEO analysis product built under his own "Quantix Nexus" brand — paste a website URL and get an automated, AI-assisted SEO report.</p>
       <a class="live-link" href="https://context-nexus-mu.vercel.app/" target="_blank" rel="noopener">View live site ↗ context-nexus-mu.vercel.app</a>
@@ -714,9 +736,12 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         <li>Built with Next.js and TypeScript, deployed on Vercel.</li>
       </ul>
       <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">AI</span><span class="tag">SEO</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/job-finder.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Job Finder cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Job Finder — Résumé Match Analyzer</h3><div class="kicker">Personal project · Live</div></div></div>
       <p>A web tool that compares a CV against a job posting and scores the match, helping job seekers tailor their résumé to a specific role.</p>
       <a class="live-link" href="https://jobfinder-ashy-psi.vercel.app/" target="_blank" rel="noopener">View live site ↗ jobfinder-ashy-psi.vercel.app</a>
@@ -724,20 +749,27 @@ html[data-theme="dark"] .search::placeholder{color:#6F7E9B}
         <li>Upload a résumé and a job description to get an instant comparison and recommendations.</li>
       </ul>
       <div class="tags"><span class="tag">Résumé Parsing</span><span class="tag">Job Matching</span></div>
+      </div>
     </div>
 
     <div class="proj">
+      <div class="proj-thumb"><img src="covers/rickshaw-rush.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Rickshaw Rush cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Rickshaw Rush</h3><div class="kicker">Browser game · 3D · Live</div></div></div>
       <p>A 3D Lahore-traffic rickshaw driving game with interior and exterior camera views, tilt steering, and engine sound.</p>
       <a class="live-link" href="https://rickshaw-rush-pk.vercel.app/" target="_blank" rel="noopener">View live site ↗ rickshaw-rush-pk.vercel.app</a>
       <div class="tags"><span class="tag">3D</span><span class="tag">Game Dev</span><span class="tag">JavaScript</span></div>
+      </div>
     </div>
 
     <div class="proj" style="margin-bottom:0">
+      <div class="proj-thumb"><img src="covers/cricket-kings-3d.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Cricket Kings 3D cover"></div>
+      <div class="proj-body">
       <div class="proj-head"><div><h3>Cricket Kings 3D</h3><div class="kicker">Browser game · 3D · In development</div></div></div>
       <p>A market-competitive 3D cricket game with T10 League and T20 Cup modes, team and ground selection, full batting and bowling, and a camera and control scheme inspired by World Cricket Championship. Phase 1 (playable core) built first.</p>
       <a class="live-link" href="https://cricket-kings-3d.vercel.app/" target="_blank" rel="noopener">View live site ↗ cricket-kings-3d.vercel.app</a>
       <div class="tags"><span class="tag">3D</span><span class="tag">Game Dev</span><span class="tag">Sports Sim</span></div>
+      </div>
     </div>
   </div>
 </section>
